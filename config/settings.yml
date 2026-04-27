@@ -1,0 +1,67 @@
+app:
+  name: "ORL-LitGraph Autopilot"
+  language: "ru"
+
+storage:
+  max_cache_gb: 20
+  max_pdf_cache_gb: 8
+  delete_raw_pdfs_after_extraction: true
+  sqlite_path: "data/db/orl_litgraph.sqlite"
+  vector_index_dir: "data/vector_index"
+
+pubmed:
+  email: ""
+  api_key: ""
+  tool: "orl-litgraph-autopilot"
+  retmax_per_query: 30
+  days_back: 7
+  max_requests_per_second_without_key: 2
+  max_requests_per_second_with_key: 8
+  timeout_sec: 30
+  retries: 3
+
+pmc:
+  download_full_text: true
+  only_open_access: true
+  max_full_texts_per_run: 10
+
+elibrary:
+  mode: "local_import_only"
+  inbox_dir: "data/inbox/elibrary"
+
+manual_pdf:
+  inbox_dir: "data/inbox/manual_pdf"
+
+search:
+  backend: "auto"
+  fallback_backend: "tfidf"
+
+embeddings:
+  provider: "auto"
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  batch_size: 16
+
+analysis:
+  min_sources_for_article: 12
+  min_sources_for_trend: 8
+  include_english_abstracts: true
+  default_focus_area: "otorhinolaryngology"
+
+automation:
+  enabled: true
+  daily_run_hour: 3
+  weekly_report_day: "sunday"
+
+safety:
+  require_citations: true
+  forbid_fake_references: true
+  medical_disclaimer: true
+  draft_only: true
+  require_claim_ledger: true
+  forbid_clinical_advice: true
+
+llm:
+  enabled: false
+  backend: "template_only"
+  model: ""
+  endpoint: ""

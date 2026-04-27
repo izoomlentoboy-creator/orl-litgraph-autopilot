@@ -1,0 +1,114 @@
+templates:
+  narrative_review:
+    name: "Narrative review"
+    description: "Описательный обзор литературы по теме."
+    sections:
+      - title
+      - abstract
+      - keywords
+      - introduction
+      - aim
+      - materials_and_methods
+      - results
+      - discussion
+      - limitations
+      - perspectives
+      - conclusion
+      - claim_ledger_summary
+      - references
+      - disclaimer
+
+  scoping_review:
+    name: "Scoping review"
+    description: "Скопинг-обзор: широкий охват, картирование тем."
+    sections:
+      - title
+      - abstract
+      - keywords
+      - introduction
+      - aim
+      - materials_and_methods
+      - results
+      - discussion
+      - limitations
+      - perspectives
+      - conclusion
+      - claim_ledger_summary
+      - references
+      - disclaimer
+
+  trend_analysis:
+    name: "Trend analysis"
+    description: "Анализ научных трендов по теме."
+    sections:
+      - title
+      - abstract
+      - keywords
+      - introduction
+      - aim
+      - materials_and_methods
+      - results
+      - discussion
+      - limitations
+      - perspectives
+      - conclusion
+      - claim_ledger_summary
+      - references
+      - disclaimer
+
+  hypothesis_article:
+    name: "Hypothesis article"
+    description: "Статья-гипотеза с явной маркировкой неподтверждённых утверждений."
+    sections:
+      - title
+      - abstract
+      - keywords
+      - introduction
+      - aim
+      - materials_and_methods
+      - results
+      - discussion
+      - limitations
+      - perspectives
+      - conclusion
+      - claim_ledger_summary
+      - references
+      - disclaimer
+
+  russian_english_literature_gap_analysis:
+    name: "Russian/English literature gap analysis"
+    description: "Сопоставление русскоязычной и англоязычной литературы."
+    sections:
+      - title
+      - abstract
+      - keywords
+      - introduction
+      - aim
+      - materials_and_methods
+      - results
+      - discussion
+      - limitations
+      - perspectives
+      - conclusion
+      - claim_ledger_summary
+      - references
+      - disclaimer
+
+  pubmed_elibrary_comparative_gap_analysis:
+    name: "PubMed–eLibrary comparative gap analysis"
+    description: "Сравнение тем PubMed/PMC и локально импортированных eLibrary-материалов."
+    sections:
+      - title
+      - abstract
+      - keywords
+      - introduction
+      - aim
+      - materials_and_methods
+      - results
+      - discussion
+      - limitations
+      - perspectives
+      - conclusion
+      - claim_ledger_summary
+      - references
+      - disclaimer
