@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation>
+      <PMID>11111111</PMID>
+      <Article>
+        <Journal>
+          <ISOAbbreviation>J ENT Test</ISOAbbreviation>
+          <Title>Journal of ENT Test</Title>
+          <JournalIssue>
+            <PubDate>
+              <Year>2024</Year>
+              <Month>Jan</Month>
+              <Day>15</Day>
+            </PubDate>
+          </JournalIssue>
+        </Journal>
+        <ArticleTitle>Deep learning in chronic rhinosinusitis: a pilot study</ArticleTitle>
+        <Abstract>
+          <AbstractText Label="BACKGROUND">Chronic rhinosinusitis (CRS) is common in otolaryngology.</AbstractText>
+          <AbstractText Label="METHODS">We trained a CNN on CT images of 320 patients.</AbstractText>
+          <AbstractText Label="RESULTS">The model achieved AUC of 0.91. Sensitivity 0.88, specificity 0.85.</AbstractText>
+          <AbstractText Label="CONCLUSIONS">Deep learning may support CRS diagnosis. Further validation is needed.</AbstractText>
+        </Abstract>
+        <AuthorList>
+          <Author>
+            <LastName>Ivanov</LastName>
+            <Initials>A</Initials>
+          </Author>
+          <Author>
+            <LastName>Smith</LastName>
+            <Initials>J</Initials>
+          </Author>
+        </AuthorList>
+        <Language>eng</Language>
+      </Article>
+      <KeywordList>
+        <Keyword>chronic rhinosinusitis</Keyword>
+        <Keyword>deep learning</Keyword>
+      </KeywordList>
+      <MeshHeadingList>
+        <MeshHeading>
+          <DescriptorName>Sinusitis</DescriptorName>
+        </MeshHeading>
+        <MeshHeading>
+          <DescriptorName>Deep Learning</DescriptorName>
+        </MeshHeading>
+      </MeshHeadingList>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">11111111</ArticleId>
+        <ArticleId IdType="doi">10.1234/test.crs.2024</ArticleId>
+        <ArticleId IdType="pmc">PMC9999991</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+  <PubmedArticle>
+    <MedlineCitation>
+      <PMID>22222222</PMID>
+      <Article>
+        <Journal>
+          <ISOAbbreviation>Otol Test</ISOAbbreviation>
+          <Title>Otology Test</Title>
+          <JournalIssue>
+            <PubDate>
+              <Year>2023</Year>
+            </PubDate>
+          </JournalIssue>
+        </Journal>
+        <ArticleTitle>Machine learning for hearing loss screening in children</ArticleTitle>
+        <Abstract>
+          <AbstractText>Random forest model evaluated on 540 audiograms.</AbstractText>
+        </Abstract>
+        <AuthorList>
+          <Author>
+            <LastName>Petrov</LastName>
+            <Initials>B</Initials>
+          </Author>
+        </AuthorList>
+        <Language>eng</Language>
+      </Article>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">22222222</ArticleId>
+        <ArticleId IdType="doi">10.1234/hearing.2023</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+</PubmedArticleSet>

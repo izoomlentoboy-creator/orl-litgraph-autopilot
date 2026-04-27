@@ -1,0 +1,3 @@
+title,authors,journal,year,doi,keywords,abstract
+"Voice disorder detection with deep learning","Petrov B.;Sidorov V.","Laryngology Today",2024,10.9999/csv.voice.2024,"voice disorder; deep learning","Deep learning system for voice disorder classification trained on 1200 recordings."
+"Pediatric obstructive sleep apnea screening","Ivanova A.","Pediatric ENT",2023,10.9999/csv.osa.2023,"OSA; pediatric; screening","Cross-sectional study evaluating OSA screening tools in 410 children."
